@@ -1,0 +1,9 @@
+import android.text.Html
+
+class PopupMessage(context: Context) : androidx.appcompat.widget.AppCompatTextView(context) {
+    fun show(text: String) {
+        val formattedText = "LEVEL<br>$text"
+        this.text = Html.fromHtml(formattedText, Html.FROM_HTML_MODE_LEGACY)
+        visibility = View.VISIBLE
+    }
+} 

@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for API 27+ -->
+    <style name="Theme.MyAppy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Cutout support for API 27+ -->
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources> 

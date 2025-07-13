@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ЦВЕТРИС</string>
+    <string name="instruction_image_description">Изображение инструкции</string>
+    <string name="instruction_swipe_left">Свайп вправо/влево - перемещает фигуру</string>
+    <string name="instruction_swipe_right">Свайп вверх - поворот фигуры</string>
+    <string name="instruction_swipe_down">Свайп вниз для ускорения падения</string>
+    <string name="instruction_tap">Нажмите для поворота фигуры</string>
+    <string name="instruction_swipe_up_rotate">Свайп вверх - перевернуть фигуру</string>
+    <string name="new_last_page_text">Фигуры укладываем по линиям и по цветам</string>
+</resources>

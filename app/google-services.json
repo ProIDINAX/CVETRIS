@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "175225758191",
+    "project_id": "myappy-f6a5d",
+    "storage_bucket": "myappy-f6a5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175225758191:android:e264b558ea7599472e161a",
+        "android_client_info": {
+          "package_name": "com.example.myappy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYJiTeJbjlToG92KmkuRM16KvjHElBYwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
